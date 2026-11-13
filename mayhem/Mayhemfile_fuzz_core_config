@@ -1,0 +1,9 @@
+project: savantenvs/mupen64plus-core
+target: fuzz_core_config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_core_config/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_core_config
+    libfuzzer: true
+    timeout: 30
